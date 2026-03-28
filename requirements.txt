@@ -1,0 +1,10 @@
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+
+# Numerical & Scientific (Dependencies of Librosa)
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Optional: For visualizing if you want to see the charts yourself
+# matplotlib>=3.7.0

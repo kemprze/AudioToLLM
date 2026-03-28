@@ -1,0 +1,903 @@
+{
+  "metadata": {
+    "source_file": "file_human.wav",
+    "sample_rate": 48000,
+    "duration_s": 48.0,
+    "total_segments": 9,
+    "whisper_model": "base",
+    "full_transcript": "Whose woods these are, I think to know. His house is in the village though, she will not see me stopping there to watch his woods fill up with snow. My little house must think it's queer, to stop without a farmhouse near, between the woods and frozen lake, the darkest evening of the year. She gives his harness bells a shake, to ask if there is some mistake. The only other sounds the sweep, of easy wind and a donif lake. Those are lovely, dark and deep, but I have promises to keep, and miles to go before I sleep, and miles to go before I sleep."
+  },
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.78,
+      "end_s": 3.18,
+      "duration_s": 2.4,
+      "text": "Whose woods these are, I think to know.",
+      "words": [
+        {
+          "word": "Whose",
+          "start_s": 0.78,
+          "end_s": 1.38
+        },
+        {
+          "word": "woods",
+          "start_s": 1.38,
+          "end_s": 1.6
+        },
+        {
+          "word": "these",
+          "start_s": 1.6,
+          "end_s": 1.86
+        },
+        {
+          "word": "are,",
+          "start_s": 1.86,
+          "end_s": 2.12
+        },
+        {
+          "word": "I",
+          "start_s": 2.44,
+          "end_s": 2.52
+        },
+        {
+          "word": "think",
+          "start_s": 2.52,
+          "end_s": 2.74
+        },
+        {
+          "word": "to",
+          "start_s": 2.74,
+          "end_s": 3.0
+        },
+        {
+          "word": "know.",
+          "start_s": 3.0,
+          "end_s": 3.18
+        }
+      ],
+      "pitch_contour_hz": [
+        69.3,
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        92.0,
+        99.1
+      ],
+      "energy": {
+        "mean_rms": 0.0357,
+        "max_rms": 0.1076
+      },
+      "mfcc_mean": [
+        -406.4700012207031,
+        147.4499969482422,
+        16.920000076293945,
+        26.09000015258789,
+        6.53000020980835,
+        3.3299999237060547,
+        6.289999961853027,
+        3.180000066757202,
+        0.18000000715255737,
+        6.190000057220459,
+        -13.859999656677246,
+        1.6200000047683716,
+        1.7899999618530273
+      ],
+      "spectral_centroid_hz": 2770.7,
+      "spectral_flatness": 0.003
+    },
+    {
+      "index": 1,
+      "start_s": 4.12,
+      "end_s": 10.18,
+      "duration_s": 6.06,
+      "text": "His house is in the village though, she will not see me stopping there to watch his woods",
+      "words": [
+        {
+          "word": "His",
+          "start_s": 4.12,
+          "end_s": 4.3
+        },
+        {
+          "word": "house",
+          "start_s": 4.3,
+          "end_s": 4.68
+        },
+        {
+          "word": "is",
+          "start_s": 4.68,
+          "end_s": 5.26
+        },
+        {
+          "word": "in",
+          "start_s": 5.26,
+          "end_s": 5.44
+        },
+        {
+          "word": "the",
+          "start_s": 5.44,
+          "end_s": 5.6
+        },
+        {
+          "word": "village",
+          "start_s": 5.6,
+          "end_s": 5.88
+        },
+        {
+          "word": "though,",
+          "start_s": 5.88,
+          "end_s": 6.22
+        },
+        {
+          "word": "she",
+          "start_s": 6.84,
+          "end_s": 6.98
+        },
+        {
+          "word": "will",
+          "start_s": 6.98,
+          "end_s": 7.1
+        },
+        {
+          "word": "not",
+          "start_s": 7.1,
+          "end_s": 7.26
+        },
+        {
+          "word": "see",
+          "start_s": 7.26,
+          "end_s": 7.62
+        },
+        {
+          "word": "me",
+          "start_s": 7.62,
+          "end_s": 7.82
+        },
+        {
+          "word": "stopping",
+          "start_s": 7.82,
+          "end_s": 8.26
+        },
+        {
+          "word": "there",
+          "start_s": 8.26,
+          "end_s": 8.7
+        },
+        {
+          "word": "to",
+          "start_s": 8.7,
+          "end_s": 9.5
+        },
+        {
+          "word": "watch",
+          "start_s": 9.5,
+          "end_s": 9.66
+        },
+        {
+          "word": "his",
+          "start_s": 9.66,
+          "end_s": 9.92
+        },
+        {
+          "word": "woods",
+          "start_s": 9.92,
+          "end_s": 10.18
+        }
+      ],
+      "pitch_contour_hz": [
+        65.4,
+        65.4,
+        65.4,
+        93.6,
+        65.4,
+        65.4,
+        73.0,
+        69.3
+      ],
+      "energy": {
+        "mean_rms": 0.036,
+        "max_rms": 0.1244
+      },
+      "mfcc_mean": [
+        -390.8399963378906,
+        130.72999572753906,
+        2.7899999618530273,
+        32.5099983215332,
+        9.329999923706055,
+        4.690000057220459,
+        5.389999866485596,
+        2.5799999237060547,
+        -2.200000047683716,
+        4.559999942779541,
+        -20.780000686645508,
+        -5.050000190734863,
+        1.3700000047683716
+      ],
+      "spectral_centroid_hz": 3025.6,
+      "spectral_flatness": 0.0052
+    },
+    {
+      "index": 2,
+      "start_s": 10.18,
+      "end_s": 11.24,
+      "duration_s": 1.06,
+      "text": "fill up with snow.",
+      "words": [
+        {
+          "word": "fill",
+          "start_s": 10.18,
+          "end_s": 10.52
+        },
+        {
+          "word": "up",
+          "start_s": 10.52,
+          "end_s": 10.74
+        },
+        {
+          "word": "with",
+          "start_s": 10.74,
+          "end_s": 10.9
+        },
+        {
+          "word": "snow.",
+          "start_s": 10.9,
+          "end_s": 11.24
+        }
+      ],
+      "pitch_contour_hz": [],
+      "energy": {
+        "mean_rms": 0.0332,
+        "max_rms": 0.0803
+      },
+      "mfcc_mean": [
+        -327.1499938964844,
+        125.5199966430664,
+        -14.470000267028809,
+        32.13999938964844,
+        -3.7300000190734863,
+        1.1100000143051147,
+        -2.950000047683716,
+        10.15999984741211,
+        -5.96999979019165,
+        6.590000152587891,
+        -33.939998626708984,
+        0.14000000059604645,
+        2.490000009536743
+      ],
+      "spectral_centroid_hz": 4263.0,
+      "spectral_flatness": 0.0095
+    },
+    {
+      "index": 3,
+      "start_s": 12.28,
+      "end_s": 18.82,
+      "duration_s": 6.54,
+      "text": "My little house must think it's queer, to stop without a farmhouse near, between the",
+      "words": [
+        {
+          "word": "My",
+          "start_s": 12.28,
+          "end_s": 12.56
+        },
+        {
+          "word": "little",
+          "start_s": 12.56,
+          "end_s": 12.76
+        },
+        {
+          "word": "house",
+          "start_s": 12.76,
+          "end_s": 13.16
+        },
+        {
+          "word": "must",
+          "start_s": 13.16,
+          "end_s": 13.76
+        },
+        {
+          "word": "think",
+          "start_s": 13.76,
+          "end_s": 14.08
+        },
+        {
+          "word": "it's",
+          "start_s": 14.08,
+          "end_s": 14.32
+        },
+        {
+          "word": "queer,",
+          "start_s": 14.32,
+          "end_s": 14.6
+        },
+        {
+          "word": "to",
+          "start_s": 15.46,
+          "end_s": 15.58
+        },
+        {
+          "word": "stop",
+          "start_s": 15.58,
+          "end_s": 15.8
+        },
+        {
+          "word": "without",
+          "start_s": 15.8,
+          "end_s": 16.24
+        },
+        {
+          "word": "a",
+          "start_s": 16.24,
+          "end_s": 16.56
+        },
+        {
+          "word": "farmhouse",
+          "start_s": 16.56,
+          "end_s": 17.1
+        },
+        {
+          "word": "near,",
+          "start_s": 17.1,
+          "end_s": 17.4
+        },
+        {
+          "word": "between",
+          "start_s": 18.3,
+          "end_s": 18.62
+        },
+        {
+          "word": "the",
+          "start_s": 18.62,
+          "end_s": 18.82
+        }
+      ],
+      "pitch_contour_hz": [
+        65.4,
+        65.4,
+        70.5,
+        65.4,
+        65.4,
+        102.0,
+        95.8,
+        94.7
+      ],
+      "energy": {
+        "mean_rms": 0.0287,
+        "max_rms": 0.1028
+      },
+      "mfcc_mean": [
+        -426.67999267578125,
+        137.17999267578125,
+        5.190000057220459,
+        24.719999313354492,
+        1.9199999570846558,
+        2.7699999809265137,
+        7.090000152587891,
+        5.239999771118164,
+        1.9900000095367432,
+        5.679999828338623,
+        -20.059999465942383,
+        -1.309999942779541,
+        5.130000114440918
+      ],
+      "spectral_centroid_hz": 3199.8,
+      "spectral_flatness": 0.006
+    },
+    {
+      "index": 4,
+      "start_s": 18.82,
+      "end_s": 22.62,
+      "duration_s": 3.8,
+      "text": "woods and frozen lake, the darkest evening of the year.",
+      "words": [
+        {
+          "word": "woods",
+          "start_s": 18.82,
+          "end_s": 19.1
+        },
+        {
+          "word": "and",
+          "start_s": 19.1,
+          "end_s": 19.46
+        },
+        {
+          "word": "frozen",
+          "start_s": 19.46,
+          "end_s": 19.8
+        },
+        {
+          "word": "lake,",
+          "start_s": 19.8,
+          "end_s": 20.12
+        },
+        {
+          "word": "the",
+          "start_s": 20.94,
+          "end_s": 21.0
+        },
+        {
+          "word": "darkest",
+          "start_s": 21.0,
+          "end_s": 21.36
+        },
+        {
+          "word": "evening",
+          "start_s": 21.36,
+          "end_s": 21.86
+        },
+        {
+          "word": "of",
+          "start_s": 21.86,
+          "end_s": 22.18
+        },
+        {
+          "word": "the",
+          "start_s": 22.18,
+          "end_s": 22.34
+        },
+        {
+          "word": "year.",
+          "start_s": 22.34,
+          "end_s": 22.62
+        }
+      ],
+      "pitch_contour_hz": [
+        65.4,
+        90.4,
+        94.7,
+        84.3,
+        95.2,
+        65.4,
+        65.4,
+        65.4
+      ],
+      "energy": {
+        "mean_rms": 0.035,
+        "max_rms": 0.09
+      },
+      "mfcc_mean": [
+        -411.07000732421875,
+        143.7100067138672,
+        2.7899999618530273,
+        34.290000915527344,
+        11.949999809265137,
+        9.670000076293945,
+        8.180000305175781,
+        0.8199999928474426,
+        -1.409999966621399,
+        5.039999961853027,
+        -23.700000762939453,
+        -3.190000057220459,
+        5.050000190734863
+      ],
+      "spectral_centroid_hz": 3002.0,
+      "spectral_flatness": 0.0073
+    },
+    {
+      "index": 5,
+      "start_s": 23.62,
+      "end_s": 28.56,
+      "duration_s": 4.94,
+      "text": "She gives his harness bells a shake, to ask if there is some mistake.",
+      "words": [
+        {
+          "word": "She",
+          "start_s": 23.56,
+          "end_s": 23.88
+        },
+        {
+          "word": "gives",
+          "start_s": 23.88,
+          "end_s": 24.12
+        },
+        {
+          "word": "his",
+          "start_s": 24.12,
+          "end_s": 24.44
+        },
+        {
+          "word": "harness",
+          "start_s": 24.44,
+          "end_s": 24.76
+        },
+        {
+          "word": "bells",
+          "start_s": 24.76,
+          "end_s": 25.36
+        },
+        {
+          "word": "a",
+          "start_s": 25.36,
+          "end_s": 25.64
+        },
+        {
+          "word": "shake,",
+          "start_s": 25.64,
+          "end_s": 26.02
+        },
+        {
+          "word": "to",
+          "start_s": 26.74,
+          "end_s": 26.84
+        },
+        {
+          "word": "ask",
+          "start_s": 26.84,
+          "end_s": 27.2
+        },
+        {
+          "word": "if",
+          "start_s": 27.2,
+          "end_s": 27.5
+        },
+        {
+          "word": "there",
+          "start_s": 27.5,
+          "end_s": 27.68
+        },
+        {
+          "word": "is",
+          "start_s": 27.68,
+          "end_s": 27.82
+        },
+        {
+          "word": "some",
+          "start_s": 27.82,
+          "end_s": 28.06
+        },
+        {
+          "word": "mistake.",
+          "start_s": 28.06,
+          "end_s": 28.56
+        }
+      ],
+      "pitch_contour_hz": [
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        65.4,
+        65.4
+      ],
+      "energy": {
+        "mean_rms": 0.0387,
+        "max_rms": 0.1309
+      },
+      "mfcc_mean": [
+        -355.54998779296875,
+        121.37000274658203,
+        -9.59000015258789,
+        32.20000076293945,
+        5.71999979019165,
+        6.929999828338623,
+        5.420000076293945,
+        1.0700000524520874,
+        -7.96999979019165,
+        2.200000047683716,
+        -21.600000381469727,
+        -0.4099999964237213,
+        0.41999998688697815
+      ],
+      "spectral_centroid_hz": 3651.7,
+      "spectral_flatness": 0.0076
+    },
+    {
+      "index": 6,
+      "start_s": 29.62,
+      "end_s": 34.2,
+      "duration_s": 4.58,
+      "text": "The only other sounds the sweep, of easy wind and a donif lake.",
+      "words": [
+        {
+          "word": "The",
+          "start_s": 29.62,
+          "end_s": 29.9
+        },
+        {
+          "word": "only",
+          "start_s": 29.9,
+          "end_s": 30.1
+        },
+        {
+          "word": "other",
+          "start_s": 30.1,
+          "end_s": 30.46
+        },
+        {
+          "word": "sounds",
+          "start_s": 30.46,
+          "end_s": 30.9
+        },
+        {
+          "word": "the",
+          "start_s": 30.9,
+          "end_s": 31.1
+        },
+        {
+          "word": "sweep,",
+          "start_s": 31.1,
+          "end_s": 31.36
+        },
+        {
+          "word": "of",
+          "start_s": 32.22,
+          "end_s": 32.54
+        },
+        {
+          "word": "easy",
+          "start_s": 32.54,
+          "end_s": 32.74
+        },
+        {
+          "word": "wind",
+          "start_s": 32.74,
+          "end_s": 33.1
+        },
+        {
+          "word": "and",
+          "start_s": 33.1,
+          "end_s": 33.44
+        },
+        {
+          "word": "a",
+          "start_s": 33.44,
+          "end_s": 33.64
+        },
+        {
+          "word": "donif",
+          "start_s": 33.64,
+          "end_s": 33.9
+        },
+        {
+          "word": "lake.",
+          "start_s": 33.9,
+          "end_s": 34.2
+        }
+      ],
+      "pitch_contour_hz": [
+        70.9,
+        65.4,
+        65.4,
+        65.4,
+        74.7,
+        65.4,
+        100.3,
+        75.1
+      ],
+      "energy": {
+        "mean_rms": 0.0406,
+        "max_rms": 0.1349
+      },
+      "mfcc_mean": [
+        -387.95001220703125,
+        126.02999877929688,
+        14.34000015258789,
+        31.280000686645508,
+        12.40999984741211,
+        7.309999942779541,
+        6.659999847412109,
+        1.2100000381469727,
+        -2.1500000953674316,
+        7.269999980926514,
+        -21.389999389648438,
+        -1.409999966621399,
+        1.2999999523162842
+      ],
+      "spectral_centroid_hz": 3617.1,
+      "spectral_flatness": 0.0082
+    },
+    {
+      "index": 7,
+      "start_s": 35.36,
+      "end_s": 43.58,
+      "duration_s": 8.22,
+      "text": "Those are lovely, dark and deep, but I have promises to keep, and miles to go before I sleep,",
+      "words": [
+        {
+          "word": "Those",
+          "start_s": 35.36,
+          "end_s": 35.66
+        },
+        {
+          "word": "are",
+          "start_s": 35.66,
+          "end_s": 36.0
+        },
+        {
+          "word": "lovely,",
+          "start_s": 36.0,
+          "end_s": 36.42
+        },
+        {
+          "word": "dark",
+          "start_s": 37.08,
+          "end_s": 37.3
+        },
+        {
+          "word": "and",
+          "start_s": 37.3,
+          "end_s": 37.76
+        },
+        {
+          "word": "deep,",
+          "start_s": 37.76,
+          "end_s": 38.06
+        },
+        {
+          "word": "but",
+          "start_s": 38.92,
+          "end_s": 39.12
+        },
+        {
+          "word": "I",
+          "start_s": 39.12,
+          "end_s": 39.36
+        },
+        {
+          "word": "have",
+          "start_s": 39.36,
+          "end_s": 39.54
+        },
+        {
+          "word": "promises",
+          "start_s": 39.54,
+          "end_s": 39.9
+        },
+        {
+          "word": "to",
+          "start_s": 39.9,
+          "end_s": 40.2
+        },
+        {
+          "word": "keep,",
+          "start_s": 40.2,
+          "end_s": 40.46
+        },
+        {
+          "word": "and",
+          "start_s": 41.6,
+          "end_s": 41.7
+        },
+        {
+          "word": "miles",
+          "start_s": 41.7,
+          "end_s": 42.02
+        },
+        {
+          "word": "to",
+          "start_s": 42.02,
+          "end_s": 42.32
+        },
+        {
+          "word": "go",
+          "start_s": 42.32,
+          "end_s": 42.54
+        },
+        {
+          "word": "before",
+          "start_s": 42.54,
+          "end_s": 42.9
+        },
+        {
+          "word": "I",
+          "start_s": 42.9,
+          "end_s": 43.1
+        },
+        {
+          "word": "sleep,",
+          "start_s": 43.1,
+          "end_s": 43.58
+        }
+      ],
+      "pitch_contour_hz": [
+        71.3,
+        65.4,
+        65.4,
+        72.2,
+        65.4,
+        65.4,
+        68.5,
+        99.1
+      ],
+      "energy": {
+        "mean_rms": 0.0343,
+        "max_rms": 0.188
+      },
+      "mfcc_mean": [
+        -421.8900146484375,
+        120.8499984741211,
+        13.84000015258789,
+        24.6200008392334,
+        13.229999542236328,
+        6.789999961853027,
+        4.96999979019165,
+        1.6100000143051147,
+        0.09000000357627869,
+        4.880000114440918,
+        -16.81999969482422,
+        -1.840000033378601,
+        5.820000171661377
+      ],
+      "spectral_centroid_hz": 3430.6,
+      "spectral_flatness": 0.0089
+    },
+    {
+      "index": 8,
+      "start_s": 44.46,
+      "end_s": 47.1,
+      "duration_s": 2.64,
+      "text": "and miles to go before I sleep.",
+      "words": [
+        {
+          "word": "and",
+          "start_s": 44.46,
+          "end_s": 44.88
+        },
+        {
+          "word": "miles",
+          "start_s": 44.88,
+          "end_s": 45.22
+        },
+        {
+          "word": "to",
+          "start_s": 45.22,
+          "end_s": 45.56
+        },
+        {
+          "word": "go",
+          "start_s": 45.56,
+          "end_s": 45.8
+        },
+        {
+          "word": "before",
+          "start_s": 45.8,
+          "end_s": 46.48
+        },
+        {
+          "word": "I",
+          "start_s": 46.48,
+          "end_s": 46.72
+        },
+        {
+          "word": "sleep.",
+          "start_s": 46.72,
+          "end_s": 47.1
+        }
+      ],
+      "pitch_contour_hz": [
+        88.8,
+        65.4,
+        88.3,
+        101.5,
+        65.4,
+        69.3,
+        73.8,
+        76.4
+      ],
+      "energy": {
+        "mean_rms": 0.0346,
+        "max_rms": 0.0927
+      },
+      "mfcc_mean": [
+        -416.1499938964844,
+        137.0800018310547,
+        17.010000228881836,
+        27.940000534057617,
+        8.489999771118164,
+        7.869999885559082,
+        8.359999656677246,
+        2.5899999141693115,
+        -3.809999942779541,
+        5.960000038146973,
+        -20.8799991607666,
+        -1.1200000047683716,
+        6.010000228881836
+      ],
+      "spectral_centroid_hz": 3347.9,
+      "spectral_flatness": 0.01
+    }
+  ]
+}

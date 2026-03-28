@@ -1,0 +1,17 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
+
+# Private session data
+conversations.json
+
+# Superseded output
+audio_profile.txt
+
+# Large audio files (keep only test WAVs if desired)
+*.mp3
+Paramore*.wav
